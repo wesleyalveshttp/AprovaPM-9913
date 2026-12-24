@@ -1,0 +1,6 @@
+{
+  "name": "Aprova PMPE IA",
+  "description": "Plataforma privada de preparação para o concurso de Soldado da Polícia Militar de Pernambuco com Professor IA, simulados, revisões e Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
